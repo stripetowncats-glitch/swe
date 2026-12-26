@@ -1,0 +1,18 @@
+name: WeaponTraitsSMP
+version: 1.2.0
+main: com.weapontraits.WeaponTraitsPlugin
+api-version: '1.21.11'
+author: Jestire
+description: Random weapon traits with kill-based weapon progression.
+commands:
+  about:
+    description: Shows who made this plugin
+    usage: /about
+  weapontraitssmp:
+    description: Weapon Traits SMP player and admin commands
+    usage: /weapontraitsSMP <reroll|set|give|reload>
+    aliases: [weapontraits, wt]
+permissions:
+  weapontraits.admin:
+    description: Allows managing WeaponTraitsSMP players and settings
+    default: op
