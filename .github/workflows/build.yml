@@ -1,4 +1,3 @@
-
 name: Build Paper plugin
 
 on:
@@ -13,6 +12,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -32,3 +32,4 @@ jobs:
         with:
           name: WeaponTraitsSMP
           path: target/WeaponTraitsSMP-*.jar
+          
